@@ -10,7 +10,7 @@ const GAMES = [
     ['2026-11-12', '7:00 PM', 'Central', false, '14075 Ken Austin Pkwy, Brooksville 34613', 'Bus', [2, 0]],
     ['2026-11-16', '6:00 PM', 'West Port', true, '', '', [1, 3]],
     ['2026-12-01', '7:00 PM', 'Williston', false, '350 Robert Philpot Wy, Williston 32696', 'Bus. Girls play too.', [0, 1]],
-    ['2026-12-03', '6:00 PM', 'Lake Weir', true, '', ''],
+    ['2026-12-03', '6:00 PM', 'Lake Weir', true, '', '', [3, 2]],
     ['2026-12-08', '7:00 PM', 'P.K. Yonge', true, '', 'Girls play too.'],
     ['2026-12-10', '6:30 PM', 'South Sumter', false, '706 N Main St, Bushnell 33513', 'Bus'],
     ['2026-12-14', '6:00 PM', 'Forest', false, '5000 SE Maricamp Rd, Ocala 34480', 'No bus (Marion Co.), own ride.'],
